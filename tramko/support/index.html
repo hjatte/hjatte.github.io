@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tramko: Support</title>
+  <meta name="description" content="Help and contact for Tramko, the Prague public transport app." />
+  <style>
+    :root {
+      --bg: #F7F7F5;
+      --surface: #FFFFFF;
+      --accent: #B5351F;
+      --accent2: #1C6B45;
+      --text: #121212;
+      --muted: #6E6E6E;
+      --border: #E2E2DE;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0; padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      font-size: 16px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    main { max-width: 720px; margin: 0 auto; padding: 48px 24px 96px; }
+    .brand { display: flex; align-items: center; gap: 12px; margin-bottom: 32px; }
+    .brand-mark { display: block; }
+    .brand-name { font-size: 22px; font-weight: 700; letter-spacing: 2px; }
+    h1 { font-size: 36px; font-weight: 800; margin: 0 0 8px; letter-spacing: -0.3px; }
+    .meta { color: var(--muted); font-size: 13px; margin-bottom: 32px; }
+    .contact {
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+      flex-wrap: wrap;
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 12px; padding: 18px 20px; margin-bottom: 36px;
+    }
+    .contact small { display: block; color: var(--muted); font-size: 13px; margin-top: 2px; }
+    .btn {
+      background: var(--accent); color: #fff; border: 0; border-radius: 8px;
+      padding: 10px 16px; font-weight: 600; text-decoration: none; font-size: 15px;
+    }
+    .faq h2 { font-size: 18px; font-weight: 700; color: var(--accent); margin: 30px 0 8px; }
+    p, ul { margin: 0 0 14px; }
+    ul { padding-left: 22px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent); text-decoration: none; border-bottom: 1px solid rgba(181,53,31,0.35); }
+    a:hover { border-bottom-color: var(--accent); }
+    em { font-style: normal; font-weight: 600; }
+    footer { margin-top: 64px; color: var(--muted); font-size: 13px; border-top: 1px solid var(--border); padding-top: 24px; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="brand">
+      <svg class="brand-mark" viewBox="0 0 100 100" width="30" height="30" aria-hidden="true">
+        <rect x="22" y="8" width="56" height="70" rx="9" fill="#B5351F"/>
+        <rect x="30" y="22" width="40" height="20" rx="3" fill="#F7F7F5"/>
+        <rect x="48" y="22" width="4" height="20" fill="#B5351F"/>
+        <rect x="31" y="52" width="13" height="11" rx="2" fill="#F7F7F5"/>
+        <rect x="56" y="52" width="13" height="11" rx="2" fill="#F7F7F5"/>
+        <rect x="46" y="0" width="8" height="10" fill="#121212"/>
+        <rect x="14" y="84" width="72" height="6" rx="3" fill="#121212"/>
+      </svg>
+      <span class="brand-name">TRAMKO</span>
+    </div>
+
+    <h1>Support</h1>
+    <p class="meta">Help, FAQs and contact.</p>
+
+    <div class="contact">
+      <div>
+        <strong>Email me</strong>
+        <small>I aim to reply within a couple of days.</small>
+      </div>
+      <a class="btn" href="mailto:harryattenborough@gmail.com">harryattenborough@gmail.com</a>
+    </div>
+
+    <div class="faq">
+      <h2>Where do the times come from?</h2>
+      <p>The timetable is PID's own, refreshed every night. Live departures, delays and vehicle positions come from Golemio, the City of Prague's open data platform. A time shown without a live marker is the timetable time.</p>
+
+      <h2>Why does a search from my location start at a stop I didn't expect?</h2>
+      <p>A search from your location looks at every stop within about 500 metres and offers the best journeys from any of them. Each result names the stop it leaves from and how far away it is, so you can choose the one that suits you.</p>
+
+      <h2>Why can't it find stops near me?</h2>
+      <p>Tramko needs your <em>precise</em> location for this. In Settings, open Privacy &amp; Security, then Location Services, then Tramko, and turn on Precise Location.</p>
+
+      <h2>How do I save a stop or a connection?</h2>
+      <p>Tap <em>Save</em> on a stop near you, or <em>Add a connection</em> on the home screen. <em>Edit</em> lets you remove or replace them.</p>
+
+      <h2>How do I see where a tram is?</h2>
+      <p>Tap its line number anywhere in the app. The live map opens showing every vehicle on that line.</p>
+
+      <h2>A departure or a stop looks wrong.</h2>
+      <p>Email me the stop, the line and the time you saw it, and I will look into it.</p>
+    </div>
+
+    <p style="margin-top:22px;font-size:14px;color:var(--muted)">See also the <a href="../privacy/">Privacy Policy</a>.</p>
+
+    <footer>
+      Tramko &middot; &copy; 2026 Harry Attenborough
+    </footer>
+  </main>
+</body>
+</html>
