@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Linework: Support</title>
+  <meta name="description" content="Help, FAQs and contact for Linework, the map designer for iPhone and iPad." />
+  <style>
+    :root {
+      --bg: #F7F7F5;
+      --surface: #FFFFFF;
+      --accent: #1F5FB5;
+      --accent2: #1C6B45;
+      --text: #121212;
+      --muted: #6E6E6E;
+      --border: #E2E2DE;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0; padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      font-size: 16px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    main { max-width: 720px; margin: 0 auto; padding: 48px 24px 96px; }
+    .brand { display: flex; align-items: center; gap: 12px; margin-bottom: 32px; }
+    .brand-mark { display: block; }
+    .brand-name { font-size: 22px; font-weight: 700; letter-spacing: 2px; }
+    h1 { font-size: 36px; font-weight: 800; margin: 0 0 8px; letter-spacing: -0.3px; }
+    .meta { color: var(--muted); font-size: 13px; margin-bottom: 32px; }
+    .contact {
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+      flex-wrap: wrap;
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 12px; padding: 18px 20px; margin-bottom: 36px;
+    }
+    .contact small { display: block; color: var(--muted); font-size: 13px; margin-top: 2px; }
+    .btn {
+      background: var(--accent); color: #fff; border: 0; border-radius: 8px;
+      padding: 10px 16px; font-weight: 600; text-decoration: none; font-size: 15px;
+    }
+    .faq h2 { font-size: 18px; font-weight: 700; color: var(--accent); margin: 30px 0 8px; }
+    p, ul { margin: 0 0 14px; }
+    ul { padding-left: 22px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent); text-decoration: none; border-bottom: 1px solid rgba(31,95,181,0.35); }
+    a:hover { border-bottom-color: var(--accent); }
+    em { font-style: normal; font-weight: 600; }
+    footer { margin-top: 64px; color: var(--muted); font-size: 13px; border-top: 1px solid var(--border); padding-top: 24px; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="brand">
+      <svg class="brand-mark" viewBox="0 0 100 100" width="30" height="30" aria-hidden="true">
+        <path d="M10 78 L42 46 L90 46" stroke="#1F5FB5" stroke-width="11" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M24 12 L24 50 L60 86" stroke="#121212" stroke-width="11" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="42" cy="46" r="10" fill="#F7F7F5" stroke="#121212" stroke-width="6"/>
+      </svg>
+      <span class="brand-name">LINEWORK</span>
+    </div>
+
+    <h1>Support</h1>
+    <p class="meta">Help, FAQs and contact.</p>
+
+    <div class="contact">
+      <div>
+        <strong>Email me</strong>
+        <small>I aim to reply within a couple of days.</small>
+      </div>
+      <a class="btn" href="mailto:harryattenborough@gmail.com">harryattenborough@gmail.com</a>
+    </div>
+
+    <div class="faq">
+      <h2>Do I need an account?</h2>
+      <p>No. Linework has no accounts and no sign-in. Your maps live on your device.</p>
+
+      <h2>Does it work offline?</h2>
+      <p>Yes, once a map has its data. Fetching streets, heights or background tiles for a new place needs a connection; after that the map draws without one. Blank maps, imported files and transit diagrams need no connection at all.</p>
+
+      <h2>Which files can I bring in?</h2>
+      <p>GPX routes, GeoJSON, KML, shapefiles (zipped or as separate files), CSV with coordinates, GeoPackage, GeoTIFF heights and imagery, and GTFS timetables. Use <em>Import a file</em> in New map, or add a layer to a map you already have.</p>
+
+      <h2>My shapefile is in a national grid, not latitude and longitude.</h2>
+      <p>Linework reads the coordinate system from the .prj file. If a file names none, it asks, and suggests the systems used where the data lies. You can also export in a chosen system.</p>
+
+      <h2>Which formats can I export?</h2>
+      <p>PNG, PDF and SVG for the finished map, at sizes up to large posters with bleed and crop marks in Pro. A poster of a map on real ground can also go out as a GeoTIFF that GIS software places correctly. The data layers export as GeoJSON, CSV, shapefile or GeoPackage.</p>
+
+      <h2>Can I print it at a known scale?</h2>
+      <p>Yes. Set a print scale such as 1:25,000 and the map, its scale bar and the printed ratio stay true on paper.</p>
+
+      <h2>What does Linework Pro add?</h2>
+      <p>Every style, unlimited maps, data coloured by its values with a key, PDF and SVG ready for print with bleed, crop marks and CMYK, and exports with no credit line. It is one purchase, not a subscription.</p>
+
+      <h2>I bought Pro and it hasn't appeared.</h2>
+      <p>Open the Pro sheet and tap <em>Restore purchase</em>. That asks the App Store to check what your Apple Account owns. Make sure you are signed in with the Apple Account you bought it on.</p>
+
+      <h2>A street or station is missing or wrong.</h2>
+      <p>Street and station data comes from <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>, so it is usually missing there too. You can draw it in by hand, or fix it on OpenStreetMap and fetch the area again.</p>
+
+      <h2>How do I delete my maps?</h2>
+      <p>Touch and hold a map in the library and choose Delete. Deleting the app removes every map with it, and they cannot be recovered afterwards.</p>
+
+    </div>
+
+    <p style="margin-top:22px;font-size:14px;color:var(--muted)">See also the <a href="../privacy/">Privacy Policy</a>.</p>
+
+    <footer>
+      Linework &middot; &copy; 2026 Harry Attenborough
+    </footer>
+  </main>
+</body>
+</html>
